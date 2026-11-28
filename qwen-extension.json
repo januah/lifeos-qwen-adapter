@@ -1,0 +1,12 @@
+{
+  "name": "lifeos-qwen-adapter",
+  "version": "1.0.0",
+  "contextFileName": "QWEN.md",
+  "mcpServers": {
+    "lifeos-bridge": {
+      "command": "node",
+      "args": ["${extensionPath}/dist/bridge.js"],
+      "cwd": "${extensionPath}"
+    }
+  }
+}
